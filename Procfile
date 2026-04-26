@@ -1,1 +1,1 @@
-worker: python settings.py
+worker: python script.py
