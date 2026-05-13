@@ -861,7 +861,7 @@ def cb(c):
         # ---------------- ТЕХПОДДЕРЖКА ----------------
         elif c.data == "support":
             kb = InlineKeyboardMarkup()
-            kb.row(InlineKeyboardButton("Написать в поддержку", url="https://t.me/KaspeskySupport"))
+            kb.row(InlineKeyboardButton("Написать в поддержку", url="https://t.me/KasperskyGiftSupport"))
             kb.row(InlineKeyboardButton(t["back"], callback_data="back"))
             bot.send_message(uid, t["support_text"], reply_markup=kb)
 
