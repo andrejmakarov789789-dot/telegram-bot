@@ -29,7 +29,7 @@ user_state = {}
 # ---------- ЯЗЫКИ ----------
 LANGUAGES = {
     "ru": {
-        "welcome": "<b>Kaspersky Gifts — самая безопасная площадка для сделок в Telegram</b>\n\n<pre>\n▰ Автоматические сделки с НФТ и подарками.\n▰ Полная защита обеих сторон.\n▰ Средства заморожены до подтверждения.\n▰ Передача через менеджера: @KaspeskySupport.\n</pre>\n\n<b>6500+ сделок · оборот $48,200</b>\n\n<i>Выберите действие ниже</i>",
+        "welcome": "<b>Kaspersky Gifts — самая безопасная площадка для сделок в Telegram</b>\n\n<pre>\n▰ Автоматические сделки с NFT-товарами.\n▰ Полная защита обеих сторон.\n▰ Средства заморожены до подтверждения.\n▰ Передача через менеджера: @KasperskyGiftSupport.\n</pre>\n\n<b>6500+ сделок · оборот $48,200</b>\n\n<i>Выберите действие ниже</i>",
         "create": "📝 Создать сделку",
         "profile": "👤 Профиль",
         "deposit": "💰 Пополнить",
@@ -58,7 +58,7 @@ LANGUAGES = {
         "deal_pay_request": "💳 <b>Сделка #{deal_id}</b>\n\n👤 Продавец: {seller}\n👤 Покупатель: {buyer}\n🛍 Товар: {desc}\n💰 Сумма: {amount} {currency}\n\n👇 Нажмите «Оплатить», если согласны.",
         "insufficient_funds": "❌ Недостаточно средств! Ваш баланс: {balance}",
         "payment_success": "✅ Оплата прошла успешно! Ожидайте передачи товара.",
-        "deal_paid_notify_seller": "✅ Сделка #{deal_id} оплачена! Передайте товар менеджеру @KaspeskySupport.\nПосле передачи ожидайте вывод средств в течение 3-7 минут\n<b>Сверяйте username менеджера!</b>",
+        "deal_paid_notify_seller": "✅ Сделка #{deal_id} оплачена! Передайте товар менеджеру @KasperskyGiftSupport.\nПосле передачи ожидайте вывод средств в течение 3-7 минут\n<b>Сверяйте username менеджера!</b>",
         "admin_confirm": "💎 Сделка #{deal_id} оплачена. Ожидает подтверждения от менеджера.",
         "deal_completed_seller": "✅ Сделка #{deal_id} завершена! Вам начислено {amount} {currency} (комиссия {commission} {currency}).",
         "deal_disputed": "❌ Сделка закрыта неуспешно (спор). Свяжитесь с поддержкой.",
@@ -83,7 +83,7 @@ LANGUAGES = {
         "choose_type": "🎯 <b>Выберите тип сделки</b>",
     },
     "en": {
-        "welcome": "<b>Kaspersky Gifts — the safest platform for deals in Telegram</b>\n\n<pre>\n▰ Automatic deals with NFTs and gifts.\n▰ Full protection for both parties.\n▰ Funds frozen until confirmation.\n▰ Transfer via manager: @@KaspeskySupport.\n</pre>\n\n<b>6500+ deals · turnover $48,200</b>\n\n<i>Choose action below</i>",
+        "welcome": "<b>Kaspersky Gifts — the safest platform for deals in Telegram</b>\n\n<pre>\n▰ Automatic deals with NFTs and gifts.\n▰ Full protection for both parties.\n▰ Funds frozen until confirmation.\n▰ Transfer via manager: @KasperskyGiftSupport.\n</pre>\n\n<b>6500+ deals · turnover $48,200</b>\n\n<i>Choose action below</i>",
         "create": "📝 Create deal",
         "profile": "👤 Profile",
         "deposit": "💰 Deposit",
@@ -112,7 +112,7 @@ LANGUAGES = {
         "deal_pay_request": "💳 <b>Deal #{deal_id}</b>\n\n👤 Seller: {seller}\n👤 Buyer: {buyer}\n🛍 Item: {desc}\n💰 Amount: {amount} {currency}\n\n👇 Press «Pay» if you agree.",
         "insufficient_funds": "❌ Insufficient funds! Your balance: {balance}",
         "payment_success": "✅ Payment successful! Wait for the item transfer.",
-        "deal_paid_notify_seller": "✅ Deal #{deal_id} paid! Transfer the item to manager @KaspeskySupport.\nAfter transfer, wait for payout within 3-7 minutes.\n<b>Verify manager's username!</b>",
+        "deal_paid_notify_seller": "✅ Deal #{deal_id} paid! Transfer the item to manager @KasperskyGiftSupport.\nAfter transfer, wait for payout within 3-7 minutes.\n<b>Verify manager's username!</b>",
         "admin_confirm": "💎 Deal #{deal_id} paid. Awaiting manager confirmation.",
         "deal_completed_seller": "✅ Deal #{deal_id} completed! You received {amount} {currency} (commission {commission} {currency}).",
         "deal_disputed": "❌ Deal closed unsuccessfully (dispute). Contact support.",
